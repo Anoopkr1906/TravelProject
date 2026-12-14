@@ -2,29 +2,34 @@ import { useState, useEffect } from 'react'
 
 const faqs = [
   {
-    question: 'How do I book a taxi or tour package in Ranchi with Sri Krishna Tour?',
+    question: 'Which is the best tour and travels in Ranchi for tour packages and cabs?',
     answer:
-      'Booking is quick and simple. You can call us directly at +91 9563526445 or fill out our online contact form. Our travel team is available 24/7 to confirm vehicle availability, share instant pricing quotes, and tailor an itinerary to your schedule.',
+      'Shri Krishna Tour and Travels is widely recognized as one of the best tour and travels in Ranchi, rated 4.9/5 by over 120+ travelers. We provide all-inclusive holiday tour packages, verified hotel accommodations, and 24/7 outstation taxi services with clean AC vehicles (Dzire, Ertiga, Innova Crysta) and courteous, vetted drivers.',
   },
   {
-    question: 'Which popular tourist destinations do you cover from Ranchi?',
+    question: 'How do I book tour and travels in Ranchi with Shri Krishna Tour and Travels?',
     answer:
-      'We provide curated tour packages and round-trip taxi services to Netarhat (Queen of Chotanagpur), Patratu Valley, Baidyanath Dham (Deoghar), Parasnath, Dassam Falls, Hundru Falls, Jonha Falls, Betla National Park, and Rajrappa Temple, along with customized inter-state outstation routes.',
+      'Booking is quick and seamless. You can call our 24/7 dispatch directly at +91 9563526445 or WhatsApp us with your travel dates, passenger count, and preferred vehicle. Our team provides instant quotes with 100% transparent pricing and zero hidden fees.',
+  },
+  {
+    question: 'Which popular tour and travel destinations do you cover from Ranchi?',
+    answer:
+      'Our curated tour and travels packages cover Netarhat (Queen of Chotanagpur), Patratu Valley & Dam, Baba Baidyanath Dham (Deoghar), Parasnath (Shikharji), Betla National Park, Rajrappa Temple, and Jharkhand waterfalls (Hundru, Dassam, Jonha), plus custom interstate outstation routes.',
+  },
+  {
+    question: 'Do you provide airport and railway station pickup in Ranchi?',
+    answer:
+      'Yes, we provide 24/7 punctual pickup and drop services for Birsa Munda Airport (IXR), Ranchi Junction Railway Station (RNC), and Hatia Station, as well as doorstep pickup across all Ranchi neighborhoods including Lalpur, Morabadi, Doranda, Harmu, Hinoo, and Ratu Road.',
   },
   {
     question: 'Is 24/7 outstation taxi service available from Ranchi?',
     answer:
-      'Yes, Sri Krishna Tour and Adventures operates 24 hours a day, 7 days a week. Whether you require an early morning airport drop, late-night emergency pickup, or multi-day outstation journey, our clean cabs and professional drivers are always on standby.',
+      'Yes, Shri Krishna Tour and Travels operates round-the-clock, 365 days a year. Whether you require an early morning airport transfer, late-night emergency pickup, or multi-day outstation road trip across Jharkhand, Bihar, Bengal, or Odisha, our sanitized cabs and professional drivers are always on standby.',
   },
   {
     question: 'Can you customize tour packages for families, elders, and corporate groups?',
     answer:
       'Absolutely. We specialize in personalized itineraries that cater to your pace and preferences. For spiritual pilgrimages, we ensure comfortable travel with minimal walking for senior citizens. For corporate or family groups, we coordinate multi-vehicle convoys and spacious seating.',
-  },
-  {
-    question: 'Do you provide hotel booking assistance along with cab services?',
-    answer:
-      'Yes, we provide end-to-end travel solutions including verified hotel and resort bookings at competitive rates across Jharkhand and nearby tourist destinations, ensuring clean rooms, good hospitality, and safe locations.',
   },
 ]
 
@@ -62,10 +67,9 @@ export default function FAQ() {
     <section className="content-section faq-section" id="faq">
       <div className="section-heading">
         <p className="section-kicker">Frequently Asked Questions</p>
-        <h2>Everything you need to know about our tours & taxi services</h2>
+        <h2>Tour and Travels in Ranchi — Helpful Answers & Booking Info</h2>
         <p className="supporting-text">
-          Got questions about routes, pricing, or bookings? Here are answers to common questions
-          travelers ask us.
+          Have questions about our Ranchi tour and travels packages, outstation taxi fares, or customized routes? Here are answers to common questions travelers ask us.
         </p>
       </div>
 

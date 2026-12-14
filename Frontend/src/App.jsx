@@ -183,7 +183,7 @@ function BrandMark() {
     <img
       className="brand-mark"
       src="/logo.jpeg"
-      alt="Shri Krishna Tour and Adventures logo - Ranchi Tour & Taxi Service"
+      alt="Shri Krishna Tour and Travels - Best Tour and Travels in Ranchi"
       width="180"
       height="54"
       loading="eager"
@@ -199,7 +199,7 @@ function QuickBookingWidget() {
 
   const handleWhatsAppBooking = () => {
     const text = encodeURIComponent(
-      `Hello Shri Krishna Tour and Adventures, I would like to book a trip from Ranchi:\n- Service: ${serviceType}\n- Destination: ${destination}\n- Vehicle: ${vehicle}\n- Date: ${travelDate || 'Flexible'}\nPlease share quote & availability.`
+      `Hello Shri Krishna Tour and Travels, I would like to book a trip from Ranchi:\n- Service: ${serviceType}\n- Destination: ${destination}\n- Vehicle: ${vehicle}\n- Date: ${travelDate || 'Flexible'}\nPlease share quote & availability.`
     )
     window.open(`https://wa.me/919563526445?text=${text}`, '_blank')
   }
@@ -208,7 +208,7 @@ function QuickBookingWidget() {
     <div className="concierge-booking-box">
       <div className="concierge-badge">
         <IconShield size={16} />
-        <span>Instant Concierge Dispatch • Zero Booking Fees</span>
+        <span>Instant Tour & Taxi Dispatch • Zero Booking Fees</span>
       </div>
 
       <div className="booking-fields-grid">
@@ -285,16 +285,16 @@ function HomePage() {
           <div className="hero-content">
             <div className="luxury-kicker">
               <span className="kicker-line" />
-              <span>Shri Krishna Tour and Adventures • Ranchi, Jharkhand</span>
+              <span>Shri Krishna Tour and Travels • Premier Tour & Travels in Ranchi</span>
               <span className="kicker-line" />
             </div>
 
             <h1 className="hero-heading">
-              Curated Journeys & Scenic Hill Escapes in Jharkhand
+              Best Tour and Travels in Ranchi — Cabs & Tour Packages
             </h1>
 
             <p className="hero-lead">
-              Welcome to Shri Krishna Tour and Adventures. From the misty pine summits of Netarhat and the hairpin turns of Patratu Valley to sacred Baidyanath Jyotirlinga yatras, we provide private, pristine AC vehicles with vetted hill chauffeurs and personalized itineraries.
+              Welcome to <strong>Shri Krishna Tour and Travels</strong> (Shri Krishna Tour and Adventures), Ranchi&apos;s leading tour and travels agency and taxi service provider. From the misty pine summits of Netarhat and the serpentine curves of Patratu Valley to sacred Baidyanath Jyotirlinga yatras, we offer complete holiday packages, 24/7 sanitized AC outstation cabs, and personalized itineraries with vetted hill chauffeurs.
             </p>
 
             <div className="trust-metrics-strip">
@@ -374,6 +374,87 @@ function HomePage() {
               </div>
             </article>
           ))}
+        </div>
+      </section>
+
+      {/* SEO Authority Section: Tour and Travels in Ranchi */}
+      <section id="tour-and-travels-ranchi" className="content-section seo-authority-section">
+        <div className="section-header-centered">
+          <div className="luxury-kicker">
+            <span className="kicker-line" />
+            <span>Premier Tour and Travels in Ranchi</span>
+            <span className="kicker-line" />
+          </div>
+          <h2>Top-Rated Tour and Travels in Ranchi for Cabs & Tour Packages</h2>
+          <p className="section-subtext">
+            As Ranchi&apos;s trusted tour and travels provider, Shri Krishna Tour and Travels delivers all-inclusive holiday tour packages, 24/7 outstation taxi hire, and comfortable travel arrangements across Jharkhand, Bihar, Bengal, and beyond.
+          </p>
+        </div>
+
+        <div className="seo-pillars-grid">
+          <article className="seo-pillar-card">
+            <div className="seo-pillar-icon">
+              <IconLuggage size={24} />
+            </div>
+            <h3>Holiday Tour Packages</h3>
+            <p>
+              Customized, all-inclusive tour packages from Ranchi to Netarhat, Patratu Valley, Baidyanath Dham (Deoghar), Parasnath, Betla National Park, and Jharkhand&apos;s waterfalls with handpicked hotels.
+            </p>
+          </article>
+
+          <article className="seo-pillar-card">
+            <div className="seo-pillar-icon">
+              <IconTaxi size={24} />
+            </div>
+            <h3>24/7 Outstation Taxi Hire</h3>
+            <p>
+              Sanitized AC sedans, MUVs, and luxury Innova Crystas for one-way and round trips from Ranchi to Patna, Jamshedpur, Bokaro, Dhanbad, Kolkata, Gaya, and all Jharkhand districts.
+            </p>
+          </article>
+
+          <article className="seo-pillar-card">
+            <div className="seo-pillar-icon">
+              <IconMapPin size={24} />
+            </div>
+            <h3>Ranchi Airport & Station Cabs</h3>
+            <p>
+              Punctual 24/7 pickup and drop at Birsa Munda Airport (IXR), Ranchi Junction (RNC), and Hatia Railway Station with guaranteed zero wait times and courteous chauffeurs.
+            </p>
+          </article>
+
+          <article className="seo-pillar-card">
+            <div className="seo-pillar-icon">
+              <IconShield size={24} />
+            </div>
+            <h3>Transparent Billing & Safety</h3>
+            <p>
+              Clear per-km and fixed package fares with zero hidden surcharges or surprise extras. Professional, verified drivers trained for steep ghat curves and safe family travel.
+            </p>
+          </article>
+        </div>
+
+        <div className="seo-localities-box">
+          <div className="seo-localities-header">
+            <IconMapPin size={18} />
+            <span>Doorstep Pickup & Tour and Travels Coverage Across Ranchi:</span>
+          </div>
+          <div className="locality-tags-list">
+            <span className="locality-pill">Birsa Munda Airport (IXR)</span>
+            <span className="locality-pill">Ranchi Railway Station</span>
+            <span className="locality-pill">Hatia Railway Station</span>
+            <span className="locality-pill">Lalpur</span>
+            <span className="locality-pill">Morabadi</span>
+            <span className="locality-pill">Doranda</span>
+            <span className="locality-pill">Harmu</span>
+            <span className="locality-pill">Hinoo</span>
+            <span className="locality-pill">Ratu Road</span>
+            <span className="locality-pill">Bariatu</span>
+            <span className="locality-pill">Dhurwa</span>
+            <span className="locality-pill">Kanke</span>
+            <span className="locality-pill">Namkum</span>
+            <span className="locality-pill">Ketari Bagan</span>
+            <span className="locality-pill">Kokar</span>
+          </div>
         </div>
       </section>
 
@@ -538,13 +619,13 @@ function ServicesPage() {
       <div className="page-header-block">
         <div className="luxury-kicker">
           <span className="kicker-line" />
-          <span>Our Travel Portfolio</span>
+          <span>Tour and Travels in Ranchi</span>
           <span className="kicker-line" />
         </div>
-        <h1>Travel Services & Taxi Hire in Ranchi</h1>
+        <h1>Tour and Travels Services & Taxi Hire in Ranchi</h1>
         <p className="page-lead">
-          From local city transfers and 24/7 outstation car rentals to curated family packages and
-          hotel accommodations, Shri Krishna Tour and Adventures delivers dependable excellence.
+          From local city transfers and 24/7 outstation car rentals to curated holiday tour packages and
+          verified hotel accommodations, Shri Krishna Tour and Travels delivers dependable excellence across Jharkhand.
         </p>
       </div>
 
@@ -688,13 +769,13 @@ function ContactPage() {
       <div className="page-header-block">
         <div className="luxury-kicker">
           <span className="kicker-line" />
-          <span>24/7 Booking & Support</span>
+          <span>24/7 Tour and Travels Concierge</span>
           <span className="kicker-line" />
         </div>
-        <h1>Contact Shri Krishna Tour and Adventures</h1>
+        <h1>Contact Shri Krishna Tour and Travels — Ranchi</h1>
         <p className="page-lead">
-          Our dispatch team is standing by 24 hours a day to assist with immediate cab bookings,
-          weekend getaways, and customized Jharkhand tour itineraries.
+          Our dispatch team is standing by 24 hours a day to assist with immediate outstation cab bookings,
+          holiday tour packages, and customized Jharkhand tour itineraries.
         </p>
       </div>
 
@@ -726,7 +807,7 @@ function ContactPage() {
               <div className="info-icon"><IconTaxi size={20} /></div>
               <div>
                 <strong>Coverage Area:</strong>
-                <span>Ranchi Local, Netarhat, Patratu, Deoghar, Parasnath & Outstation</span>
+                <span>All Ranchi Localities (Airport, Station, Lalpur, Doranda, Harmu, Hinoo, Morabadi), Netarhat, Patratu, Deoghar & Outstation</span>
               </div>
             </li>
             <li>
@@ -740,7 +821,7 @@ function ContactPage() {
 
           <div className="contact-direct-actions">
             <a
-              href={`https://wa.me/919563526445?text=Hello%20Sri%20Krishna%20Tour%2C%20I%20would%20like%20to%20book%20a%20trip.`}
+              href={`https://wa.me/919563526445?text=Hello%20Shri%20Krishna%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20book%20a%20trip.`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-whatsapp-booking"
@@ -822,7 +903,7 @@ function AppLayout() {
 
           <div className="header-actions">
             <a
-              href="https://wa.me/919563526445?text=Hello%20Sri%20Krishna%20Tour%2C%20I%20would%20like%20to%20inquire%20about%20a%20cab%20or%20tour."
+              href="https://wa.me/919563526445?text=Hello%20Shri%20Krishna%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20inquire%20about%20a%20cab%20or%20tour."
               target="_blank"
               rel="noopener noreferrer"
               className="header-wa-btn"
@@ -877,7 +958,7 @@ function AppLayout() {
         </nav>
 
         <div className="mobile-menu-footer">
-          <p>24/7 Ranchi Travel & Taxi Dispatch</p>
+          <p>24/7 Ranchi Tour and Travels & Taxi Dispatch</p>
           <a href={`tel:${BUSINESS_INFO.phoneDisplay}`} className="header-cta">
             <IconPhone size={16} />
             <span>Call +91 9563526445</span>

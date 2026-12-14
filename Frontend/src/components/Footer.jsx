@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="footer-brand-lockup">
             <img
               src="/logo.jpeg"
-              alt="Shri Krishna Tour and Adventures Logo"
+              alt="Shri Krishna Tour and Travels - Best Tour and Travels in Ranchi"
               className="footer-logo"
               width="180"
               height="60"
@@ -19,7 +19,7 @@ export default function Footer() {
             />
           </div>
           <p className="footer-about">
-            <strong>Shri Krishna Tour and Adventures</strong> (also known as Sri Krishna Tour and Adventures) is Ranchi&apos;s premier travel concierge and taxi operator. Specializing in scenic Jharkhand hill escapes, sacred pilgrimages, and reliable 24/7 outstation car rentals with vetted chauffeurs.
+            <strong>Shri Krishna Tour and Travels</strong> (also known as Shri Krishna Tour and Adventures) is Ranchi&apos;s premier tour and travels agency and 24/7 taxi service provider. Specializing in scenic Jharkhand tour packages, sacred pilgrimages, and reliable outstation car rentals with vetted chauffeurs.
           </p>
           <div className="footer-badge">
             <span className="star-rating">
@@ -29,7 +29,7 @@ export default function Footer() {
           </div>
           <div className="footer-quick-cta">
             <a
-              href={`https://wa.me/919563526445?text=Hello%20Shri%20Krishna%20Tour%20and%20Adventures%2C%20I%20would%20like%20to%20inquire%20about%20a%20tour%20or%20taxi.`}
+              href={`https://wa.me/919563526445?text=Hello%20Shri%20Krishna%20Tour%20and%20Travels%2C%20I%20would%20like%20to%20inquire%20about%20a%20tour%20package%20or%20taxi.`}
               target="_blank"
               rel="noopener noreferrer"
               className="footer-wa-btn"
@@ -42,13 +42,13 @@ export default function Footer() {
 
         {/* Quick Links Column */}
         <div className="footer-col">
-          <h3 className="footer-title">Navigation</h3>
+          <h3 className="footer-title">Tour and Travels</h3>
           <ul className="footer-links">
             <li>
               <Link to="/">Home Overview</Link>
             </li>
             <li>
-              <Link to="/services">Travel & Cab Services</Link>
+              <Link to="/services">Tour Packages & Cabs</Link>
             </li>
             <li>
               <Link to="/reviews">Guest Testimonials</Link>
@@ -114,8 +114,8 @@ export default function Footer() {
             <li>
               <span className="icon-wrap"><IconTaxi size={18} /></span>
               <div>
-                <strong>Operational Reach:</strong>
-                <span>Ranchi, All Jharkhand & Outstation</span>
+                <strong>Local Ranchi & Outstation Reach:</strong>
+                <span>Airport, Railway Station, Lalpur, Morabadi, Doranda, Harmu, Hinoo & across Jharkhand</span>
               </div>
             </li>
           </ul>
@@ -125,10 +125,10 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="footer-bottom-container">
           <p>
-            © {new Date().getFullYear()} <a href={SITE_URL}>Shri Krishna Tour and Adventures</a>. All rights reserved.
+            © {new Date().getFullYear()} <a href={SITE_URL}>Shri Krishna Tour and Travels</a>. All rights reserved.
           </p>
           <p className="footer-seo-meta">
-            Premier Tour Operator & Outstation Taxi Service in Ranchi | Official Portal:{' '}
+            Best Tour and Travels in Ranchi | 24/7 Outstation Taxi & Holiday Tour Packages | Official Portal:{' '}
             <a href="https://www.srikrishnatour.in">www.srikrishnatour.in</a>
           </p>
         </div>

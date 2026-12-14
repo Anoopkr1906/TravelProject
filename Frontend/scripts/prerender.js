@@ -22,41 +22,41 @@ const routes = [
   {
     path: '/services',
     dir: 'services',
-    title: 'Travel Services & Taxi Hire in Ranchi | Shri Krishna Tour and Adventures',
+    title: 'Tour and Travels Services & Taxi Hire in Ranchi | Shri Krishna Tour and Travels',
     description:
-      'Explore reliable travel services in Ranchi with Shri Krishna Tour and Adventures: outstation taxi service, curated tour packages, hotel bookings, weekend adventure trips, group travel, and 24/7 on-trip assistance.',
+      'Explore premier tour and travels services in Ranchi with Shri Krishna Tour and Travels: 24/7 outstation taxi hire, customized holiday tour packages, hotel bookings, airport transfers, and weekend trips.',
     keywords:
-      'Shri Krishna Tour and Adventures services, taxi services Ranchi, car hire Ranchi, outstation cab Ranchi, hotel booking Jharkhand, tour packages Ranchi, group tour travel agency, cab booking Ranchi, Shri Krishna travels',
+      'Tour and travels services Ranchi, tour and travels in Ranchi, tour and travels Ranchi, taxi services Ranchi, car hire Ranchi, outstation cab Ranchi, hotel booking Jharkhand, tour packages Ranchi, group tour travel agency, Shri Krishna tour and travels',
     breadcrumbName: 'Services',
   },
   {
     path: '/reviews',
     dir: 'reviews',
-    title: 'Customer Reviews & Ratings | Shri Krishna Tour and Adventures',
+    title: 'Customer Reviews & Ratings | Shri Krishna Tour and Travels Ranchi',
     description:
-      'Read authentic customer reviews for Shri Krishna Tour and Adventures. Rated 4.9/5 by travelers for polite drivers, clean cars, punctual service, and memorable itineraries.',
+      'Read authentic customer reviews for Shri Krishna Tour and Travels. Rated 4.9/5 by travelers in Ranchi for polite drivers, clean cabs, punctual service, and unforgettable tour packages.',
     keywords:
-      'Shri Krishna Tour and Adventures reviews, Shri Krishna Tour reviews, Ranchi travel agency ratings, best taxi service Ranchi feedback, trusted tour operator Jharkhand',
+      'Shri Krishna Tour and Travels reviews, tour and travels in Ranchi reviews, Shri Krishna Tour reviews, Ranchi travel agency ratings, best taxi service Ranchi feedback, trusted tour operator Jharkhand',
     breadcrumbName: 'Reviews',
   },
   {
     path: '/experiences',
     dir: 'experiences',
-    title: 'Past Customer Experiences & Travel Stories | Shri Krishna Tour and Adventures',
+    title: 'Tour and Travel Experiences & Itineraries | Shri Krishna Tour and Travels',
     description:
-      'Discover memorable travel stories from guests of Shri Krishna Tour and Adventures: spiritual family pilgrimages, scenic Netarhat hill trips, and corporate outings planned seamlessly in Jharkhand.',
+      'Discover memorable tour and travel stories from guests of Shri Krishna Tour and Travels: spiritual pilgrimages, scenic Netarhat hill trips, and outstation cab tours planned seamlessly from Ranchi.',
     keywords:
-      'Shri Krishna Tour and Adventures experiences, Netarhat trip experience, spiritual tour Baidyanath dham, corporate travel Ranchi, Jharkhand tour stories, travel memories Ranchi',
+      'Shri Krishna Tour and Travels experiences, tour and travels in Ranchi itineraries, Netarhat trip experience, spiritual tour Baidyanath dham, corporate travel Ranchi, Jharkhand tour stories',
     breadcrumbName: 'Experiences',
   },
   {
     path: '/contact',
     dir: 'contact',
-    title: 'Contact Us | Shri Krishna Tour and Adventures Ranchi - Call 9563526445',
+    title: 'Contact Tour and Travels in Ranchi | Shri Krishna Tour and Travels - Call 9563526445',
     description:
-      'Contact Shri Krishna Tour and Adventures in Ranchi, Jharkhand. Call +91 9563526445 for immediate taxi booking, family tour packages, outstation cabs, and custom trip planning.',
+      'Contact Shri Krishna Tour and Travels in Ranchi, Jharkhand. Call +91 9563526445 for immediate taxi booking, holiday tour packages, 24/7 outstation cabs, and custom trip planning.',
     keywords:
-      'contact Shri Krishna Tour and Adventures, Shri Krishna Tour contact, cab booking number Ranchi, travel agency phone Ranchi, book taxi Jharkhand, Ranchi travel contact',
+      'contact Shri Krishna Tour and Travels, tour and travels in Ranchi contact number, tour and travels phone Ranchi, cab booking number Ranchi, travel agency phone Ranchi, book taxi Jharkhand',
     breadcrumbName: 'Contact Us',
   },
 ]
