@@ -4,6 +4,9 @@ import './App.css'
 import SEO from './components/SEO'
 import Footer from './components/Footer'
 import FAQ from './components/FAQ'
+import { ReviewsProvider } from './context/ReviewsContext'
+import { useReviews } from './context/useReviews'
+import { HomeReviewsSection, ReviewCard, ReviewSubmissionForm } from './components/ReviewsSection'
 import { SEO_PAGES, BUSINESS_INFO } from './seoConfig'
 import {
   IconTaxi,
@@ -124,33 +127,6 @@ const fleetData = [
     capacity: '7 Passengers + 1 Driver',
     luggage: '5 Large Bags',
     features: ['Captain Seats', 'Superior Ride Comfort', 'High Ground Clearance', 'VIP & Long-Distance Choice'],
-  },
-]
-
-const reviews = [
-  {
-    name: 'Amit Kumar',
-    location: 'Ranchi, Jharkhand',
-    comment:
-      'Exceptional service. The driver arrived 15 minutes early, the Dzire was pristine, and his driving through the tricky Patratu curves was extremely gentle and safe. Highly recommend for families!',
-    rating: 5,
-    trip: 'Patratu Valley Family Day Tour',
-  },
-  {
-    name: 'Priya Sinha',
-    location: 'Patna, Bihar',
-    comment:
-      'Booked a 3-day round trip to Netarhat. The hotel reservation and driver coordination were handled with true professionalism. We never had to worry about a thing.',
-    rating: 5,
-    trip: 'Netarhat 3D/2N Tour Package',
-  },
-  {
-    name: 'Vikas Verma',
-    location: 'Kolkata, West Bengal',
-    comment:
-      'We visited Baidyanath Dham with my elderly parents. The driver was deeply respectful and accommodated frequent rest stops without any hesitation. Outstanding hospitality.',
-    rating: 5,
-    trip: 'Deoghar Pilgrimage Tour',
   },
 ]
 
@@ -575,6 +551,9 @@ function HomePage() {
         </div>
       </section>
 
+      {/* Guest Reviews & Live Submission */}
+      <HomeReviewsSection />
+
       {/* FAQ Accordion with Schema */}
       <FAQ />
 
@@ -675,6 +654,8 @@ function ServicesPage() {
 }
 
 function ReviewsPage() {
+  const { reviews, isLoading } = useReviews()
+
   return (
     <section className="page-section">
       <SEO {...SEO_PAGES.reviews} />
@@ -691,23 +672,16 @@ function ReviewsPage() {
         </p>
       </div>
 
+      <ReviewSubmissionForm title="Submit Your Review" />
+
+      <div className="reviews-list-header">
+        <h2>Traveler Testimonials ({reviews.length})</h2>
+        {isLoading && <span className="reviews-sync-pill">Syncing latest reviews...</span>}
+      </div>
+
       <div className="reviews-grid">
         {reviews.map((rev) => (
-          <article key={rev.name} className="review-spotlight-card">
-            <div className="review-card-stars">
-              {[...Array(rev.rating)].map((_, i) => (
-                <IconStar key={i} size={16} />
-              ))}
-            </div>
-            <p className="review-quote">&ldquo;{rev.comment}&rdquo;</p>
-            <div className="review-author-info">
-              <div>
-                <strong>{rev.name}</strong>
-                <span>{rev.location}</span>
-              </div>
-              <span className="review-trip-badge">{rev.trip}</span>
-            </div>
-          </article>
+          <ReviewCard key={rev.id} review={rev} />
         ))}
       </div>
     </section>
@@ -1003,7 +977,9 @@ function AppLayout() {
 function App() {
   return (
     <BrowserRouter>
-      <AppLayout />
+      <ReviewsProvider>
+        <AppLayout />
+      </ReviewsProvider>
     </BrowserRouter>
   )
 }
